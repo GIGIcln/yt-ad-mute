@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "YT Ad Mute & Skip",
+  "version": "0.1.1",
+  "description": "Muta la scheda durante le pubblicità di YouTube e preme Salta.",
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    { "matches": ["https://www.youtube.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}

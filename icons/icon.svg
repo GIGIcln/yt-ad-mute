@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1f2430"/>
+  <!-- altoparlante -->
+  <path d="M18 48h18l26-22v76L36 80H18z" fill="#fff"/>
+  <!-- salta -->
+  <path d="M70 42l28 22-28 22z" fill="#ffb020"/>
+  <rect x="101" y="42" width="10" height="44" rx="3" fill="#ffb020"/>
+</svg>

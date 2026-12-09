@@ -1,4 +1,4 @@
-# YT Ad Mute & Skip
+# Ad Mute & Skip
 
 *[English version](README.md)*
 

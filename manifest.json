@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "YT Ad Mute & Skip",
+  "name": "Ad Mute & Skip",
   "version": "0.2.0",
   "description": "Muta la scheda durante le pubblicità di YouTube (e preme Salta) e di Twitch.",
   "background": {
